@@ -8,7 +8,7 @@ Because there is never enough TODO apps in the world
 
 # How does it work
 
-Open `index.html` and update the goas as you wish
+Open `index.html` and update the goals as you wish
 
 # How can I contribute to the project
 
